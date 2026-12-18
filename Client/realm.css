@@ -1,0 +1,30 @@
+body[data-scene] #world{visibility:hidden}
+body[data-scene=battle] #sky{background:#121414 url('pass.png') center /cover no-repeat}
+body[data-scene=map] #sky{background:#0e0e0e}
+body[data-scene=map] #game{--edge:clamp(48px,8vh,80px)}
+body[data-scene=map] #game :is(header,.mapfoot){height:var(--edge);background:var(--grain),var(--charcoal);color:#f3dfb9;font-family:var(--serif);border-color:#ae8c57;box-shadow:0 3px 18px #0008;z-index:3}
+body[data-scene=map] #game .resources{gap:2vw}
+body[data-scene=map] #game .resources span{font-size:clamp(14px,1.1vw,22px);white-space:nowrap}
+body[data-scene=map] #game .relic{width:1.5em;height:1.5em}
+body[data-scene=map] #anchors{isolation:isolate;overflow:hidden}
+body[data-scene=map] #anchors:before{content:'';position:absolute;pointer-events:none}
+#anchors .chartCell small{display:block;font:500 .8em/1.25 var(--serif);color:#f3dcae}
+#anchors .chartCell.owned small{color:#bfe2b7}
+body:is([data-scene=pub],[data-scene=manor],[data-scene=forge]) #game .side{top:50%;width:clamp(266px,23vw,460px)}
+body:is([data-scene=pub],[data-scene=manor],[data-scene=forge]) #game .side .list{min-height:0;overflow:auto;padding-right:4px}
+#game .side .summary{font-size:clamp(14px,1.06vw,20px);padding:6px 1px;line-height:1.6;color:#e2ceaa}
+#game .side .hint{font:clamp(14px,1vw,20px)/1.7 var(--serif);margin:5px 0;color:#cdbda3}
+#game .side .label{font:600 clamp(16px,1.19vw,22px) var(--serif)}
+#game .side .step{min-height:46px}
+#game .side .sign{width:31px;height:31px;min-width:29px;padding:0;line-height:1;background:#362b1e6e;border:1px solid #97754498;color:#f3d9a4}
+#game .side .step b{min-width:1.5em;text-align:center;color:#ead4a8}
+#game .side .sign:not(:disabled):hover,#game .side .sign.guideFocus{background:#7855299e;color:#fff4d8}
+#game .side .utilities{gap:8px}
+#game .side .utilities .btn{min-width:0;padding-inline:7px;font-size:clamp(14px,1.09vw,19px)}
+#game .side .btn.primary span .relic{width:1.5em;height:1.5em}
+#game .recruit{display:flex;flex-direction:column;justify-content:center;gap:5px;width:100%;align-items:center;padding:9px 5px;flex:none;background:linear-gradient(105deg,#49372066,#2d261aa8,#4134215c);border:1px solid #a17b42b5;box-shadow:inset 0 0 0 2px #0e0b08;color:#f5dfb3;font:600 clamp(17px,1.26vw,24px) var(--serif);letter-spacing:.1em}
+#game .recruit:not(:disabled):hover{border-color:#ebc784;background:#66431f80}
+#game .recruit:disabled{opacity:.77}
+#game .recruit b{font:16px Georgia;color:#f7cb7e}
+#game .recruit small{font:clamp(13px,.94vw,17px)/1.5 var(--serif);letter-spacing:0;color:#d9c8ab}
+@media(max-height:635px){#game .side .summary{padding-block:1px;font-size:14px}#game .recruit{padding:5px;gap:1px}#game .side .utilities .btn{min-height:32px}}

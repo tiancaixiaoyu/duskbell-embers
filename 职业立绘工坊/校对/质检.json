@@ -1,0 +1,165 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/101-\u5c60\u9f99\u8005.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2917256,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/108-\u91cd\u88c5\u9a91\u58eb.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2711631,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/2-\u6218\u795e.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2707935,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/200-\u72c2\u6218\u58eb.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2641367,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/300-\u52c7\u58eb.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2966489,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/400-\u5192\u9669\u8005.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2417299,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/401-\u6218\u58eb.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2790412,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    },
+    {
+      "path": "C:/Users/Administrator/Documents/DungeonCastle/\u804c\u4e1a\u7acb\u7ed8\u5de5\u574a/\u8bd5\u7ed8/500-\u5f11\u795e\u8005.png",
+      "format": "PNG",
+      "mode": "RGB",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2458669,
+      "color_count": ">65535",
+      "has_alpha": false,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "transparent_pixels": 0,
+      "content_bounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "problems": []
+    }
+  ]
+}

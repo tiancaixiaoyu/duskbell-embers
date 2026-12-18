@@ -1,0 +1,89 @@
+{
+  "source": "2.5.34",
+  "apkSHA256": "5e197f59c4169f2f8cc8c90d40e1fb815349ed6b729164152853ad92927b9e02",
+  "tablesSHA256": "fe13c5d088d9497b68f6be6baa7100d88e7b03c77c79897af4e2656d9a3010f5",
+  "gold": 1,
+  "goldMs": 500,
+  "gatherMs": 30000,
+  "drops": [
+    {
+      "id": 8,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "id": 9,
+      "min": 6,
+      "max": 12
+    },
+    {
+      "id": 5,
+      "need": 1056,
+      "probability": 45,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 10,
+      "need": 1057,
+      "probability": 30,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 11,
+      "need": 1058,
+      "probability": 20,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 12,
+      "need": 1060,
+      "probability": 20,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 13,
+      "need": 1059,
+      "probability": 18,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 15,
+      "need": 1061,
+      "probability": 10,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "id": 16,
+      "need": 1063,
+      "probability": 7,
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "worker": {
+    "building_id": 2,
+    "building_add": 5,
+    "interval_cal": 20,
+    "interval_cal_diamond": 10,
+    "ck_turn": 3
+  },
+  "pipeline": 43,
+  "bag": 15,
+  "seats": 1,
+  "noFood": 3,
+  "eventBuilding": 36,
+  "eventSeconds": 200,
+  "verified": {
+    "building": 68,
+    "worker": 19,
+    "produce": 108,
+    "item": 311,
+    "soldier": 98
+  }
+}

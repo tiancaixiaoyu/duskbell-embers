@@ -1,0 +1,143 @@
+﻿暮钟余烬　·　弑神者之路　/　第二版
+
+中文为复用稿。英文长版为本次实际使用的提示词。短版供 Midjourney 试画，参数是建议起点，未经外部平台实测。
+从一阶到六阶，先让角色学会使用武器，再让画面展现他能撼动的世界。每位角色单独成图。
+
+
+01　冒险者　一阶　拳击
+
+中文设计稿
+
+一阶冒险者，二十二岁的清瘦青年，微卷的栗发、雀斑，戒备地望向右方。俯视幽暗地窖的石拱门，身上只有打补丁的亚麻衫、褪色苔绿兜帽、绳带和旧行囊。一手把小铁提灯压低，烛光照亮下颌，另一手攥紧缠布的拳头。苔绿冷光衬出温暖的肤色。没有武器和护甲，让勇气从眼神里透出来。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create one exceptional ORIGINAL dark medieval fantasy RPG character illustration, vertical portrait 3:4, full bleed, a premium collectible art book plate. Luminous realistic oil-paint glazing in skin and precisely designed costume details, incisive angular brushwork and rough atmospheric edges in deep shadows. Elegant, charismatic and brutally grounded. Lifelike human adult anatomy, expressive unidealized human texture, wonderfully sculpted cheekbones, concentrated gaze, cinematic value separation, exquisite face in upper third as sharp focal point, dynamic strong readable silhouette even in thumbnail. From head to upper thighs with air around the head. No lettering, no borders, no interface, no collage, no watermark. No anime, no cartoon, no photocosplay, no stiff catalog modeling, no game UI, no glossy airbrushed 3D, no modern tech. One character.
+
+THE LANTERN BEARER — the very first, poorest class of a grand adventure. Capture a young man with undeniable heroic potential in extremely humble clothes. Spontaneous and beautiful, wiry, sun-tanned 22 year old male with untidy wavy chestnut hair damp with rain, a few freckles, a small cut on the lip, strong dark eyebrows, bright hazel eyes, clean-shaven jaw. A fiercely intelligent sideways glance, his breath held for just a beat, courage overtaking fear. He has heard a footfall in the dark. Primitive hand wraps are his only weapon.
+Inside an intimate mossy stone crypt doorway, we catch him a little from above, slightly hunched under the low arch, torso turning to protect himself, face sharply turned to the right. His near linen-wrapped right fist clenched and rising by his chest, visible thumb wrapped over the fingers in a natural boxer's guard. With his other hand he lowers a SMALL simple punched-tin and horn medieval candle lantern by its wire bail in the lower right corner, a soft point of golden light illuminating the knuckles and side of the jaw. Loose linen off-white work shirt with rolled sleeves and a mended elbow. Short tattered faded moss green wool hood pushed BACK on his shoulders. Worn leather shoulder strap, rolled blanket and light canvas pack, plain rope belt. A narrow triangle of outdoor cool green light reveals a path through low branches beyond the rough arch behind him. Lovely intimate pools of darkness, cold damp green and mushroom brown, soft lamplight, dust sparkling in that tiny beam. Resist the impulse to decorate him. NO armor, sword, metal bracers, shield, jewelry, crown, glows, magic, fire or armies. His simple face and that tense fist must carry the entire adventure.
+
+Midjourney 参考词
+
+A brave young adult wanderer turning in a damp crypt doorway, hazel eyes, wavy chestnut hair, freckles. One linen wrapped fist in guard, a tiny iron candle lantern casting light across his jaw. Patched moss green hood pushed back, rough linen shirt, bedroll. A shaft of cold forest light. Intimate high angle. Bare of weapons and armor. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 100 --no text, watermark, border, cartoon
+
+──────────────────
+
+
+02　战士　一阶　斩击
+
+中文设计稿
+
+一阶战士，利落短发和眼角的浅伤，目光越过盾沿锁定对手。平视雨中木栅，穿浸湿的旧棉甲，肩膀只补了一块熟皮。红褐围巾，左臂顶起红白漆剥落的旧木圆盾，右手短剑贴身切出，雨珠沿剑刃飞散。首次有了制式装备，仍看不到金饰和重甲。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create one exceptional ORIGINAL dark medieval fantasy RPG character illustration, vertical portrait 3:4, full bleed, a premium collectible art book plate. Luminous realistic oil-paint glazing in skin and precisely designed costume details, incisive angular brushwork and rough atmospheric edges in deep shadows. Elegant, charismatic and brutally grounded. Lifelike human adult anatomy, expressive unidealized human texture, wonderfully sculpted cheekbones, concentrated gaze, cinematic value separation, exquisite face in upper third as sharp focal point, dynamic strong readable silhouette even in thumbnail. From head to upper thighs with air around the head. No lettering, no borders, no interface, no collage, no watermark. No anime, no cartoon, no photocosplay, no stiff catalog modeling, no game UI, no glossy airbrushed 3D, no modern tech. One character.
+
+THE FOOT SOLDIER. He is one of the rank and file, just learned the sword, and only owns an old shield, plain short sword and a few mail links. A naturally very handsome brawny young adult man of 27 with cropped rain-wet ash brown hair swept back off his temples, heavy eyebrows and fiercely focused light grey eyes; slightly crooked nose, chiseled jaw, dark stubble and one small fresh scratch across a cheek. There is no hesitation. This is a soldier with the makings of a legend. No helmet. Profile turned three-quarters towards the LEFT, eyes locked on a target just beyond the frame. Face bright against a grey rainy sky. 
+A vigorous close-quarter step forward on the muddy ground between two dark timber palisades in driving rain. Strong side-on composition at eye level. His left arm drives a humble ROUND raw plank shield strapped to his forearm at an oblique angle in the lower RIGHT of the painting; visible round iron boss, nicked iron rim, worn stripes of faded chalk-white and oxblood red paint rubbed almost to bare wood. It protects his side, never hides the face or torso. His RIGHT hand grips a practical SHORT arming sword with a plain straight iron crossguard at waist height, blade slicing out hard towards the lower LEFT edge of the picture, beads of rain tracing the cut. Keep sword hand, hilt, and blade connected. Cheap rain-soaked charcoal quilted gambeson, a simple mail collar and worn boiled leather shoulder patch, narrow rust red homespun scarf tied close to his neck, two short frayed ends swept by the rain. No elaborate metal plate, decorations, gold, gems, runes, cape, fur, crown or magic. Slate steel, cold rain, muted brick red. A sliver of pale storm light shines along the edge of his blade and cheekbone against a dark wall; water sprays up around his knees. He must look exceptionally daring and real in his poverty.
+
+Midjourney 参考词
+
+A striking young adult foot soldier lunging in driving rain between timber palisades. Wet cropped hair, determined grey eyes, quilted charcoal gambeson, a rust scarf, a chipped round wood shield with worn red and chalk stripes on the right, a short arming sword cutting left. Eye level, droplets tracing the blade, pale slate sky. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 100 --no text, watermark, border, cartoon
+
+──────────────────
+
+
+03　勇士　二阶　锋芒乍现
+
+中文设计稿
+
+二阶勇士，鬓角剃短，金辫迎风，靛蓝决斗衣上第一片锤制亮钢肩甲。她压低身位，侧身迎向雪中的对手，右手将长刀抽出一掌，左手稳住鞘口。穗带和发辫甩向身后，画面只有刀锋反射一道冷光。表现技艺和自信。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create one exceptional ORIGINAL dark medieval fantasy RPG character illustration, vertical portrait 3:4, full bleed, a premium collectible art book plate. Luminous realistic oil-paint glazing in skin and precisely designed costume details, incisive angular brushwork and rough atmospheric edges in deep shadows. Elegant, charismatic and brutally grounded. Lifelike human adult anatomy, expressive unidealized human texture, wonderfully sculpted cheekbones, concentrated gaze, cinematic value separation, exquisite face in upper third as sharp focal point, dynamic strong readable silhouette even in thumbnail. From head to upper thighs with air around the head. No lettering, no borders, no interface, no collage, no watermark. No anime, no cartoon, no photocosplay, no stiff catalog modeling, no game UI, no glossy airbrushed 3D, no modern tech. One character.
+
+THE DUEL CHAMPION. A brilliant, strikingly beautiful athletic adult woman swordswoman aged 29, intelligent severe features, sharp aquiline nose, softly sun-darkened olive skin, dark intense brows and ice-blue eyes in a hawk's unwavering stare. Her profile is unmistakable: one long thick wheat-gold plait from a high braided crest, a shaven temple with a small pale scar, the braid flying in a huge single arc back to the upper RIGHT. No helmet. Her jaw is tense but her lips have the faintest hint of a confident smile. The skill is called First Glint. Show the moment a single-edged long sword first comes out of its sheath in a windswept snowy duel on a mountain path.
+Dynamic elegant side silhouette leaning toward the LEFT, profile in three-quarter view, weight dropped to spring, body a bow of stored energy. Both hands BELOW her sternum, uncluttered and realistic. Right leather-gloved hand drawing a European single-edged long messer sword toward the lower left, her left hand holding the dark sheath against the right side of the painting by her hip. A short handspan of bare silver blade visible perfectly aligned between the crossguard and the scabbard, glinting like a sliver of sunlight, NO supernatural glow or beam. A long INDIGO silk sword tassel whips away from the pommel. Her armor is earned but practical: a fitted deep-indigo padded dueling coat, hem whipping about the thigh, a single polished plain steel spaulder, a narrow dull-steel chest cuirass with fine hammered edges, dark riding leather and leather sword belt, all scarred by use. No ornate decoration, gold, jewellery, pauldrons of a queen, crown, flags, supernatural elements or bulky armor. A shadowy granite outcrop isolates her face against a pale snow slope and diagonal gusts of powdered snow. Daylight gleams on her cheek, blade and golden hair. The distant posts of an old fencing yard below. Indigo, pewter and wheat gold. Clear negative space. Economy and beautiful speed.
+
+Midjourney 参考词
+
+A beautiful athletic adult woman duelist in poised three-quarter profile on a snowy mountain pass, shaved temple, a single wheat gold braid arcing behind her, watchful eyes. Dark indigo dueling coat and one bright plain steel spaulder. Drawing a long messer just one handspan, glint of winter light between the hilt and sheath. Indigo tassel in swirling snow. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 150 --no text, watermark, border, cartoon
+
+──────────────────
+
+
+04　狂战士　三阶　猛击
+
+中文设计稿
+
+三阶狂战士，魁梧赤发壮汉，眉眼之间横抹骨白战纹，黑狼皮在背后掀开。俯视他突进的一步，腰背扭转，双手分握同一根硬木长柄，一柄方头破城锤正要越肩砸下。灰白浓烟衬着锤头，脚下飞起炭灰与零星火屑。力量全来自体格和惯性。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create one exceptional ORIGINAL dark medieval fantasy RPG character illustration, vertical portrait 3:4, full bleed, a premium collectible art book plate. Luminous realistic oil-paint glazing in skin and precisely designed costume details, incisive angular brushwork and rough atmospheric edges in deep shadows. Elegant, charismatic and brutally grounded. Lifelike human adult anatomy, expressive unidealized human texture, wonderfully sculpted cheekbones, concentrated gaze, cinematic value separation, exquisite face in upper third as sharp focal point, dynamic strong readable silhouette even in thumbnail. From head to upper thighs with air around the head. No lettering, no borders, no interface, no collage, no watermark. No anime, no cartoon, no photocosplay, no stiff catalog modeling, no game UI, no glossy airbrushed 3D, no modern tech. One character.
+
+THE BERSERKER — the moment before a brutal hammer strike. Eruptive close-up physical power. A towering brawler, devastatingly rugged handsome man in his mid thirties with a heavy jaw, broken nose and short auburn forked beard, sides of head close shaven, a wild crest of thick fiery copper hair whipping almost vertically upwards, a bold SINGLE band of CHALK WHITE war paint scraped across both eyes leaving the irises intensely visible. Furious ice-grey human eyes and gritted teeth, spitting a ragged breath, hard planes of his sweat-streaked face in fierce foreshortening. The bareheaded warrior's skull is tilted FORWARD at us in a headlong charge. At this stage sheer physical power dwarfs the normal human duelist; there is still no magic.
+Look slightly down into the charge as his muscular trunk twists: he is just bringing an extremely heavy TWO-HANDED WAR HAMMER up and over one shoulder. Its massive, battered squared black iron head kicks up on the upper LEFT against the pale ash sky and shows a single broad flat striking face covered with hammer dents. Plain dark wood handle, steel straps, two anatomically correct, widely spaced hands holding this same straight haft, inclined diagonally across the lower torso to lower right, away from the face. Strongly asymmetrical pose. No axe, no spikes, no other weapon. A huge dark shaggy black wolf-pelt mantle sweeps off his far shoulder in an eruption of fur to the RIGHT. Thick scarred bare arms and torso crossed with thick black leather battle harness and plate segments, iron ring fastener, wrapped forearms, wide leather armored girdle, layered rough kilt over dark trousers. A blast of dislodged cinders and coal dust, just a few electric orange sparks flying up from the ground around him; behind him charred trees retreat into a wall of white kiln smoke. A firelight rim underlights the black hammer and the fur. Broad black, umber, bone-white, furnace orange. Intense and brutal, majestic, terrifying but HUMAN, not a monster, no glowing eyes, no blood, no gore, no fantasy spells, no crown or gold trim.
+
+Midjourney 参考词
+
+A massive human berserker hurtling forward, furious grey eyes beneath a white stripe of warpaint, cropped sides and a wild copper crest, black wolf pelt erupting behind him. Two hands gripping the long haft of one brutal square iron war hammer lifted over one shoulder. High angle over the charge, white smoke, charcoal flying through embers. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 165 --no text, watermark, border, cartoon
+
+──────────────────
+
+
+05　屠龙者　四阶　愤怒回旋
+
+中文设计稿
+
+四阶屠龙者，成熟的女猎手，颊侧有灼痕，赤褐高马尾中夹一缕白发。她在覆雪的玄武岩崖边回旋，墨绿龙鳞甲的肩上只露一枚龙牙，长柄钢钩和绳索扫起弧形雪雾。身后的冰龙只露半脸，金色竖瞳比人头还大。镜头放低，让观者看清她回望巨龙时的从容。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create one exceptional ORIGINAL dark medieval fantasy RPG character illustration, vertical portrait 3:4, full bleed, a premium collectible art book plate. Luminous realistic oil-paint glazing in skin and precisely designed costume details, incisive angular brushwork and rough atmospheric edges in deep shadows. Elegant, charismatic and brutally grounded. Lifelike human adult anatomy, expressive unidealized human texture, wonderfully sculpted cheekbones, concentrated gaze, cinematic value separation, exquisite face in upper third as sharp focal point, dynamic strong readable silhouette even in thumbnail. From head to upper thighs with air around the head. No lettering, no borders, no interface, no collage, no watermark. No anime, no cartoon, no photocosplay, no stiff catalog modeling, no game UI, no glossy airbrushed 3D, no modern tech. One character.
+
+THE DRAGONSLAYER — her skill is the furious spinning cleave. First truly legendary hunter in the progression. A magnificent adult woman, late thirties, unforgettable beauty with a commanding mature profile, high cheekbones, sharp brow, deep bronze skin, narrow amber eyes, a pale healed burn tracing one cheekbone and one white lock in her long dark russet hair gathered into a storm-whipped high ponytail. Face clearly visible in the upper middle turned towards the right, eyes glancing up and back past us, fierce, assessing the distance, breath steaming, utterly unafraid. No helmet or crown. In one elegant fluid turn with her back half to the viewer, powerful shoulders twisting, thighs braced against a frozen basalt ledge. A dynamic S curve of long wind-lashed auburn hair toward the LEFT. The face is the beautifully lit sharpest focal point.
+Seen at slightly low angle. In the foreground she sweeps an immense DRAGON HUNTING GLAIVE in a wide horizontal arc across the lower third; blackened straight haft, a SINGLE very distinctive long curved barbed steel blade like a harpoon crossed with a falcon's talon, connected at the end on the RIGHT. One hand grips the middle, the butt passes behind the hip. A heavy braided tether trails away in a loop, sparkling with ice. Impact sends a crescent of powdered snow across the ground not a magical beam. Her well-fitted functional hunting armor is a magnificent bricolage of overlapping deep petroleum-green scales, burnished copper rivets, portions of black chain and a SINGLE swept-back ivory dragon tusk rising from the near shoulder guard. No wings on her, no ornate gold.
+Behind and above the human, out of the icy blue mist in the upper RIGHT looms the side of an absolutely ENORMOUS weathered grey dragon's face at close quarters — one baleful fiery amber slit-pupil eye larger than her head, sharply silhouetted ridges like a glacier. The scale of that one eye is everything. The dragon is largely obscured by streaks of fog and snow, softer, with just the hint of an enormous serrated jaw. A tiny distant cliff monastery below them. Cool pale teal glacial backlight cutting her silhouette, a fierce copper glint reflected on her cheek. Storytelling on a frightening scale, very strong values, white winter, dark teal and copper, no text, no golden halo, no flames or red cape.
+
+Midjourney 参考词
+
+Fearless mature woman dragon hunter mid-turn on a snowy basalt ledge, bronze cheek with an old burn scar, high auburn ponytail with a white streak. Petroleum green scale brigandine, one ivory dragon tusk shoulder. A barbed glaive sweeps a crescent of snow. One enormous amber reptilian eye in an icy dragon face looms out of pale glacial fog behind her. Low angle. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 200 --no text, watermark, border, cartoon
+
+──────────────────
+
+
+06　战神　五阶　斩击
+
+中文设计稿
+
+五阶战神，三十五岁的黑发统帅，束发用的金扣如半顶断冠，眉间一道旧痕，冷眼俯视。腰部以下低机位仰拍，斩击刚收势，右手握长柄，刃口烧亮的缺月巨斧横过前景。玄铁甲仅一侧有旧金狮首，厚重猩红披风卷成一面战旗。火光从战场云层中撕开，低处万千枪尖呼应这个人的动作。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create one extraordinary premium dark medieval fantasy RPG character KEY ART painting. Portrait orientation 3:4, full bleed, painted to the edges. A WAR GOD, original character. The fantasy lies in the stature, devastating handsome face, noble posture, old armor craftsmanship, the weight of the weapon and supernatural scale. Aim for a jaw-dropping collectors edition cover, fine-art masterwork. Not a photograph of an actor in costume. Intricate yet bold figurative concept painting, expressive painterly edges against lucid vivid details, sculptural light, ink darks with flashes of metal.
+
+COMPOSITION: dynamic knee-up three-quarter portrait, camera looking slightly upward from hip height. His head near the upper third, prominent and exquisite, both upper legs visible at the bottom. The whole silhouette of his shoulders and weapon is easy to read. He stands half turned away, powerfully twisting back toward us, his striking bare face turned down with a ferocious, imperious glare straight at us, his jaw set, utterly in command. A peerlessly handsome 35-year-old male warlord, lean powerful physique, high razor cheekbones, strong square jaw with short black stubble, proud straight nose, narrow dark brows, a hairline scar through one brow. Long ink-black hair loosely gathered high by a small toothed gold clasp like the broken tips of a crown, black strands whipping horizontally across the sky, one or two across his cheek. Amber fire reflected in profoundly human eyes. No helmet obscures the face.
+He has just completed a terrifying sweep of an enormous long-hafted single crescent execution axe. His lowered right gauntlet grips the middle of its dark, straight shaft that spans from the lower left to the upper right in front of his waist, with an enormous, exquisitely designed half-moon iron axe blade dominating the lower left foreground, gold inlay eroded, the slender sharpened white edge catching fire and trailing a few flying sparks. Let it read as an AXE, physically attached to its haft, no other weapon. An antique lion's head is wrought in relief on ONE imposing blackened steel shoulder, full sculpted breastplate of overlapping fluted black iron with sparing weathered old-gold tracery and hammered rivets. Several leather battle belts, tarnished mail at joints. An impossibly rich blood crimson mantle lashes up behind him in a single vast S-curved torn banner, taking up a bold quarter of the frame. Every surface scarred but majestic. Behind him a distant broken army of spears far below, backlit by a white-gold breach in roiling smoke, black cinders riding the wind. Deep carmine, warm gold, bone ivory and iron, broad masses of contrasting value. Make the face the brightest sharpest focal point, not the sky. Noble, lethal, emotionally arresting. No horn, no bald head, no ordinary soldier, no shouting, no extra hands, no UI, no title or text, no border, no collage, no cartoon, no plastic skin.
+
+Midjourney 参考词
+
+A devastatingly handsome black haired warlord with stubble, amber gaze and a broken gold hair clasp, commanding a distant sea of spears. Blackened fluted armor with a single gilt lion pauldron. He lowers an enormous crescent axe across the foreground after one sweeping strike. Deep crimson mantle whips up like a banner. Low angle, white gold break in smoke, charred steel and scarlet. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 240 --no text, watermark, border, cartoon
+
+──────────────────
+
+
+07　弑神者　六阶　斩击
+
+中文设计稿
+
+六阶弑神者，银白长发被风吹向画面右侧，冷灰双眼，鼻梁一道细旧伤。低视点，近乎正面，踏着倾倒的白石神像向前，墨蓝哥特板甲，残破蓝绒和断金链。垂手握直刃黑剑，刃边仅一丝金线。身后漆黑的日蚀被一道斜金光切开，两半略微错位。人物的动作比战神更克制，天象替他交代上一剑。竖幅 3∶4，单人暗黑中世纪奇幻立绘。写实油画质感，明暗清晰，面部是第一焦点。画面延伸到边缘，无文字、界面、边框和水印。
+
+英文出图原词
+
+Create a premium original dark high fantasy character painting in portrait 3:4, full bleed, legendary endgame character splash art of THE GODSLAYER. A mythic, achingly beautiful and dangerous young adult male swordsman in an almost monochromatic ruined heaven. This is an iconic character reveal, diabolically regal, immense negative space and unforgettable silhouette, gallery grade. Sophisticated painterly fantasy illustration with thin layers of oil glazes, razor-sharp facial features, scumbled edges, monumental environment and realistic medieval details. Distinctly illustrated, not cosplay photography. 
+
+KNEE-UP, low horizon, quiet forward movement down the face of a toppled colossal marble idol, almost frontal pose: he steps through the falling ash after the impossible killing stroke. A long diagonal sweep from the flowing hair at upper right, through a single relaxed gauntlet to the sword blade across lower left. His head in the upper third, keep his devastatingly handsome bare face a clear large focal point. Slim imposing tall swordsman in his early thirties with angular high cheeks, tapered jaw, straight dark eyebrows and extremely pale steel grey irises, a fine diagonal healed wound across the nose. Gaze aimed down toward the viewer, eerily calm and merciless, proud, human. A wind-lifted mane of VERY LONG flowing moon-white hair, blowing in elegant long pale ribbons to the right like a white storm across the black sky, a few strands grazing one eye. No helmet, no beard, no crown. 
+Asymmetric articulated blue-black Gothic plate fitted to a lean athletic body: high gorget framing the jaw, overlapping blade-shaped faulds, exquisite sharp ridged silver edges like exposed cathedral ribs, one tall swept-back pauldron. Torn midnight-blue velvet, broken fine gold chains across the chest. In one lowered hand he holds one stupendously long, broad, STRAIGHT obsidian greatsword, visible gothic cruciform hilt, only a thread of burning gold along a single edge, sloping outward across the foreground. The weapon is real, weighty, not a laser. His other hand loose by his side. At his back a vast black eclipsed sun split by an impossibly thin diagonal slice of incandescent gold, two subtly misaligned halves high in the sky like a severed divine halo, NOT attached to the man. In the lower distance, two fragments of a gigantic broken white marble deity's face, a closed eye and brow dwarfing ruined cathedral arches in the fog. Cold blue-white lateral key light sculpts his face, razor-edge gold rim, almost black metal. A single visual hierarchy: silver hair and expression first, one sword second, broken heaven third. Dramatic value separation, majestic beauty, brutally austere, never fussy. No writing, no lettering, no watermark or UI, no frame, no extra faces on the character, no double swords, no extra limbs, no blood, no flat anime or cartoon styling.
+
+Midjourney 参考词
+
+A hauntingly handsome adult godslayer, long moon white hair sweeping right, calm steel eyes, striding down a fallen marble deity. Articulated blue-black cathedral plate armor, torn midnight velvet, broken fine gold chains. A lowered obsidian greatsword with a single thread of gold. A vast black solar eclipse sliced in two by a thin diagonal gold cut, ruined white arches. Almost frontal, low horizon, glacial silver and midnight blue. Dark medieval fantasy RPG character art, painterly oil glazes, sharp expressive face, strong silhouette, cinematic contrast, three quarter length --ar 3:4 --s 250 --no text, watermark, border, cartoon

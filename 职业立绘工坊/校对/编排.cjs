@@ -1,0 +1,21 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),hash=require('node:crypto');
+const db=JSON.parse(fs.readFileSync('../Visual/assets.js','utf8').split('const DB=')[1].trim().replace(/;$/,''));
+const heroes=JSON.parse(fs.readFileSync('校对/设计.json','utf8'));
+const info=JSON.parse(fs.readFileSync('校对/质检.json','utf8'));
+assert(info.ok);
+const report=heroes.map((r,i)=>{
+ const u=db.soldier.find(u=>u.id===r.id);assert.equal(u.name,r.name);
+ if(i>0&&i<7)assert.equal(u.fore,heroes[i-1].id);
+ r.rank='一二三四五六'[u.quality-1]+'阶';r.skill=u.skillname;
+ const f=r.id+'-'+r.name+'.png',file='试绘/'+f,b=fs.readFileSync(file);
+ assert.equal(Buffer.compare(fs.readFileSync('原图对照/'+f),fs.readFileSync('../Client/portraits/units/'+f)),0);
+ const technical=info.assets.find(x=>x.path.endsWith('/'+f));
+ assert.equal(technical.width*4,technical.height*3);
+ return {id:r.id,name:r.name,role:i<7?'弑神者分支':'另一路线参照',file,skill:u.skillname,fore:u.fore,rank:r.rank,width:technical.width,height:technical.height,sha256:hash.createHash('sha256').update(b).digest('hex'),source:'OpenAI ImageGen · 独立文生图',usage:'项目试绘，未发布，原图无修改',technical_checks_passed:true,approved:false};
+});
+assert.equal(new Set(report.map(r=>r.sha256)).size,8);
+fs.writeFileSync('校对/来源与状态.json',JSON.stringify(report,null,2));
+const output=fs.readFileSync('校对/画册模板.html','utf8').replace('__DATA__',()=>JSON.stringify(heroes));
+fs.writeFileSync('弑神者之路.html',output);
+fs.writeFileSync('本组提示词.txt','\uFEFF暮钟余烬　·　弑神者之路\r\n\r\n第 1 至 7 张为主线。重装骑士来自士兵分支，在这里用作对照。中文为精简设计稿，英文为这次实际使用的提示词，Midjourney 版本供另行试画。\r\n\r\n'+heroes.map((u,i)=>[(i<7?'0'+(i+1):'另附')+'　'+u.name+'　'+u.rank+'　'+u.skill,'中文设计稿',u.zh,'英文出图原词',u.prompt,'Midjourney 参考词',u.mj].join('\r\n\r\n')).join('\r\n\r\n──────────────────\r\n\r\n'));
+console.log(report.map(v=>v.name+' '+v.width+'×'+v.height).join(' / '));

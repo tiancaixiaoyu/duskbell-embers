@@ -1,0 +1,49 @@
+/* Keep the image and the crack-aligned sparks on the same crop. */
+body[data-scene=splash] #sky{background:#0b0b0b url('vesper.png') 65% 32% / cover no-repeat}
+body[data-scene=splash] #world{visibility:hidden}
+body[data-scene=splash] #game:before{box-shadow:none}
+#game .titlepage{
+ padding:0 0 0 5vw;align-items:center;justify-content:flex-start;
+ background:radial-gradient(ellipse 25% 20% at 23% 73%,#05030485,transparent),linear-gradient(90deg,#05050654,#09070732 32%,transparent 58%),linear-gradient(0deg,#08050491,transparent 27%)
+}
+.titlepage .startMenu{
+ width:min(36.5vw,65vh);gap:0;margin:0 0 3.3vh;align-items:center;
+ color:#dec8a0;font-family:var(--serif);text-shadow:0 2px 6px #080606
+}
+.titlepage .vesperMark{width:43%;height:auto;color:#cea770;filter:drop-shadow(0 0 10px #bb772549);margin-bottom:.5vh}
+.titlepage .vesperWord{width:100%;height:auto;filter:saturate(.58) brightness(1.04) drop-shadow(0 5px 8px #000b)}
+.vesperLatin{
+ display:flex;align-items:center;width:94%;gap:1.05em;margin-top:.65vh;
+ font:clamp(10px,min(.94vw,1.68vh),23px)/1.25 "Times New Roman",serif;
+ text-transform:uppercase;color:#e5c590;letter-spacing:.25em;white-space:nowrap
+}
+.vesperLatin:before,.vesperLatin:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,transparent,#d2a868)}
+.vesperLatin:after{transform:rotate(180deg)}
+.titlepage button.start{
+ width:84%;display:grid;place-items:center;margin:8vh 0 2vh;
+ font:600 clamp(20px,min(1.85vw,3.3vh),44px)/1.2 var(--serif);
+ letter-spacing:.27em;color:#ffe8bd;height:clamp(46px,7.65vh,102px);
+ background:linear-gradient(90deg,transparent,#50352383 18%,#a064317a 50%,#50352383 82%,transparent);
+ text-shadow:0 1px 5px #0a0604,0 0 22px #d18b3d77;transition:filter .2s
+}
+.titlepage .start:before,.titlepage .start:after{content:'';position:absolute;left:0;right:0;width:auto;border:0;box-shadow:none;transform:none;height:1px;top:0;background:linear-gradient(90deg,transparent,#ab794a 21%,#f8da9f 50%,#ab794a 79%,transparent)}
+.titlepage .start:after{top:auto;bottom:0}
+.titlepage .start span{display:flex;align-items:center;justify-content:center;gap:1.28em;padding-left:.27em}
+.titlepage .start span:before,.titlepage .start span:after{content:'';width:.29em;height:.29em;transform:rotate(45deg);background:#f7d693;outline:1px solid #cca362a8;outline-offset:3px;box-shadow:0 0 14px #ffa62d9e;transition:translate .24s}
+.titlepage .start span:after{margin-left:-.27em}
+.titlepage button.start:is(:hover,:focus-visible){filter:brightness(1.32)}
+.titlepage .start:hover span:before{translate:.35em}
+.titlepage .start:hover span:after{translate:-.35em}
+.titlepage .duel-link{font:clamp(16px,min(1.32vw,2.38vh),32px)/1.5 var(--serif);color:#ebd7b7;padding:.55em;text-shadow:0 2px 4px black}
+.titlepage .duel-link svg{width:1.2em;height:1.2em;color:#d6b785}
+.titlepage .syslinks{margin-top:1.8vh;gap:0}
+.titlepage .settingsTitle{padding:.55em 1.2em;line-height:1.4;letter-spacing:.13em;color:#d6c5af;font-size:clamp(16px,min(1.24vw,2.23vh),28px);text-shadow:0 1px 3px #000,0 0 5px #000}
+.titlepage .settingsTitle svg{width:1em;height:1em}
+.titlepage .settingsTitle+.settingsTitle:before{content:'';position:absolute;left:0;width:1px;height:1em;background:#b6956a83}
+.titlepage .legends{color:#eadbc2}
+@media(max-aspect-ratio:3/2){
+ #game .titlepage{padding-left:3vw;background:linear-gradient(90deg,#0505068c,#08070959 38%,transparent 68%),linear-gradient(0deg,#06040191,transparent 27%)}
+ .titlepage .startMenu{width:42vw}
+}
+@media(min-aspect-ratio:2/1){#game .titlepage{padding-left:calc(24vw - 32vh)}}
+@media(prefers-reduced-motion:reduce){.titlepage .startMenu{animation:none}.titlepage .start span:before,.titlepage .start span:after{transition:none}}

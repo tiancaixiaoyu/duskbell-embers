@@ -1,0 +1,18 @@
+#matte,#sprites{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#matte[hidden],#sprites[hidden],.poptip[hidden],.metrics[hidden]{display:none!important}
+body:has(.trialPane)>.metrics{display:none}
+.poptip,.metrics{position:fixed;z-index:50;background:#14120fe6;color:#efdfbf;box-shadow:0 4px 19px #0007;pointer-events:none;font:14px "Microsoft YaHei",sans-serif;border:1px solid #ab8c5a88}
+.metrics{bottom:1px;left:0;padding:5px 10px;font:12px Consolas,"Microsoft YaHei",monospace}
+.poptip{top:22%;left:50%;transform:translateX(-50%);padding:9px 24px;letter-spacing:2px}
+.titlepage{background:linear-gradient(90deg,#0a0a0bd9,#090a0ca8 29%,#0c0e112d 53%,transparent 70%),linear-gradient(180deg,#06060670 0%,transparent 23%,transparent 66%,#060606d4)}
+.titlepage .startMenu{width:min(36vw,60vh);gap:clamp(12px,2.3vh,32px)}
+.titlepage .duel-link{font-size:clamp(17px,1.34vw,26px);color:#f9e1ab}
+.titlepage .settingsTitle{font-size:16px;letter-spacing:.15em}
+.titlepage .settingsTitle svg{width:18px;height:18px}
+.syslinks{display:flex;gap:24px;align-items:center}
+.legends{position:absolute;bottom:3.6vh;right:3.1vw;display:flex;gap:21px;color:#d5c6ae;letter-spacing:.11em;font-size:13px;text-shadow:0 1px 4px #000}
+.legends kbd{font:12px Georgia;padding:3px 6px;border:1px solid #9c8868b0;border-radius:2px;color:#efd8ab;background:#181512b0;margin-right:6px}
+.legends button{background:none;border:none;font:inherit;color:inherit;display:flex;align-items:center;padding:4px;cursor:pointer}
+.legends button:hover{color:#ffe5a7}
+.trialPane .townBack{bottom:1.7%;color:#dfceab;font:15px "SimSun";letter-spacing:.12em}
+@media(max-width:1080px){.titlepage .startMenu{width:39vw}.legends{font-size:12px}.titlepage .btn.start{min-height:47px}}

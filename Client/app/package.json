@@ -1,0 +1,8 @@
+{
+  "name": "vesper-embers",
+  "productName": "暮钟余烬",
+  "version": "1.0.0",
+  "description": "暮钟余烬",
+  "main": "main.cjs",
+  "private": true
+}

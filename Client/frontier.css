@@ -1,0 +1,35 @@
+#keepView img[hidden]{display:none}
+body[data-scene=city] #game .side{width:clamp(269px,23.5vw,455px);top:50%}
+body[data-scene=city] #game .side .list{min-height:0;flex:1 1 auto;padding-right:4px}
+body[data-scene=city] #game .side .summary{flex:none;font:clamp(14px,1.07vw,19px)/1.42 var(--serif);color:#dfd4bf}
+body[data-scene=city] #game .side .summary em{color:#e3bd7a;font:normal 17px Georgia}
+body[data-scene=city] #game .side .step{border-bottom:1px solid #ab8a563d;padding:8px 0;grid-template-columns:minmax(66px,1fr) 32px 32px 32px;min-height:64px}
+body[data-scene=city] #game .side .step .label{font:600 clamp(16px,1.15vw,21px) var(--serif);text-align:left}
+body[data-scene=city] #game .side .step .output{font-size:13px;line-height:1.65}
+body[data-scene=city] #game .side .step .sign{color:#f9dda4;background:#8f693224;border:1px solid #a7824f7a}
+body[data-scene=city] #game .side .step .sign:disabled{opacity:.45}
+body[data-scene=city] #game .side .step .guideFocus{color:#fff4d9;background:#80552f}
+#game #anchors .supplySpot{z-index:2;overflow:visible;outline-offset:4px}
+body[data-scene] #game #anchors .supplySpot span{position:absolute;left:50%;top:99%;transform:translate(-50%,0);line-height:1.95;padding:0 1.3em;color:#ffdf9e}
+body[data-scene] #game #anchors .supplySpot.resting span{color:#d1c8b5}
+#game #anchors .supplySpot span small,.side [data-wood-time]{font:normal 15px Georgia;color:#ecc082;letter-spacing:.02em}
+#game #anchors .supplySpot span small:empty,.side [data-wood-time]:empty{display:none}
+body[data-scene=city] #game #anchors .supplySpot span{top:1%;transform:translate(-50%,-100%)}
+#overlay .pathGo{padding-inline:31px;letter-spacing:.1em}
+.futureLabel{margin:15px 0 4px;font:600 15px var(--serif);letter-spacing:.16em;color:#c4a778;display:flex;align-items:center;gap:12px}
+.futureLabel:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,#ad885976,transparent)}
+.previewRow,.buildStart{display:flex;width:100%;align-items:center;gap:11px;color:#dacdb6;min-height:45px;padding:5px 7px;letter-spacing:.06em;border-bottom:1px solid #94734835}
+.previewRow small{margin-left:auto;color:#baa98c;font:14px var(--serif)}
+.previewRow .ico{color:#b59a70;width:15px;height:15px}
+.previewRow b,.buildStart b{font:20px Georgia;color:#d6b47c}
+.previewRow:hover,.buildStart:hover{background:#b68b4724}
+.buildStart{justify-content:space-between;color:#f3d59b;background:linear-gradient(100deg,#99703834,transparent);border-left:2px solid #bc975c;padding-left:14px;font-size:15px}
+.buildPath{font-size:16px;text-align:center;color:#e8d9bd}
+.pathChain{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:10px;padding:15px 0 22px;font:600 16px var(--serif);color:#c2b192}
+.pathChain i{font:18px Georgia;color:#aa8a52}
+.pathChain .open{color:#ffdc8c}
+.pathChain .done{color:#b4c79c}
+.pathCost{font-size:14px;color:#c0b69e}
+.pathNow{margin-top:20px;padding:12px;background:linear-gradient(90deg,transparent,#96734822,transparent);border-block:1px solid #9f7c4c59;color:#fce2af}
+.pathNow small{display:block;color:#bea478;letter-spacing:.15em;font:14px var(--serif);margin-bottom:6px}
+@media(max-height:625px){body[data-scene=city] #game .side .step{min-height:55px;padding-block:4px}body[data-scene=city] #game .side .summary{padding:3px 0}}

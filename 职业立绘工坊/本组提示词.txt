@@ -1,0 +1,145 @@
+﻿暮钟余烬　·　弑神者之路
+
+第 1 至 7 张为主线。重装骑士来自士兵分支，在这里用作对照。中文为精简设计稿，英文为这次实际使用的提示词，Midjourney 版本供另行试画。
+
+01　冒险者　一阶　拳击
+
+中文设计稿
+
+冒险者。歪斜的大背架、暖色提灯、缠布拳头。从地窖里面朝外看。刚下绳的年轻人把灯探进黑暗，另一只拳下意识护住下巴。主色为泥褐、松石灰、灯芯橙。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+A young adult itinerant adventurer taking his first step into a flooded crypt. View from inside the dark passage, slightly ABOVE him, close, intimate. Anxious freckled face, unruly chestnut curls, worn tawny wool hood thrown back, soaked patched tunic. A ridiculous towering square frame pack made of bent sticks with a tightly rolled faded teal bedroll across the top, a tin cup dangling from one side. He stoops beneath its weight. On the RIGHT he reaches a small glowing horn lantern into the darkness toward the viewer, on the LEFT his other hand forms a clenched fist wrapped in frayed linen, held protectively close to his chin. No weapon, no armor. Amber lantern light below alert eyes glancing into the crypt to his right, soft turquoise fog from the pinhole cave opening. Narrow crouched silhouette of an inexperienced scavenger, drips cross the light.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+A young adult itinerant adventurer taking his first step into a flooded crypt. View from inside the dark passage, slightly ABOVE him, close, intimate. Anxious freckled face, unruly chestnut curls, worn tawny wool hood thrown back, soaked patched tunic. A ridiculous towering square frame pack made of bent sticks with a tightly rolled faded teal bedroll across the top, a tin cup dangling from one side. He stoops beneath its weight. On the RIGHT he reaches a small glowing horn lantern into the darkness toward the viewer, on the LEFT his other hand forms a clenched fist wrapped in frayed linen, held protectively close to his chin. No weapon, no armor. Amber lantern light below alert eyes glancing into the crypt to his right, soft turquoise fog from the pinhole cave opening. Narrow crouched silhouette of an inexperienced scavenger, drips cross the light. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+02　战士　一阶　斩击
+
+中文设计稿
+
+战士。被劈开的红白圆盾、铁锅盔、短剑。平视战壕，左臂抬盾格挡，右手短剑从盾侧平切，眼睛锁死来敌。主色为褪白、暗砖红、铁灰。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+A rank-and-file infantry swordsman in his thirties, broken nose, dark short stubble, eyes locked fiercely on an opponent at eye level. Captured in a compact sideways step in a muddy defensive trench. An unmistakable cheap broad-brimmed iron kettle helm sheds streams of heavy rain directly beside his eyes, rough mail coif under it, padded russet gambeson. His raised left arm braces a distinctly CIRCULAR planked shield, chipped white and brick red in two broad halves, a battered iron boss. Its upper rim is close to his cheek, a huge axe notch cuts a wedge out of the circle. The right hand cuts a short iron sword horizontally from the other side of his shield, the blade flashing across the low foreground, believable sword grip. Half-length close action portrait with face in upper center, grey wet reeds and blurred stakes in pale storm light. No heraldic lion, no plate armor, no cloak.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+A rank-and-file infantry swordsman in his thirties, broken nose, dark short stubble, eyes locked fiercely on an opponent at eye level. Captured in a compact sideways step in a muddy defensive trench. An unmistakable cheap broad-brimmed iron kettle helm sheds streams of heavy rain directly beside his eyes, rough mail coif under it, padded russet gambeson. His raised left arm braces a distinctly CIRCULAR planked shield, chipped white and brick red in two broad halves, a battered iron boss. Its upper rim is close to his cheek, a huge axe notch cuts a wedge out of the circle. The right hand cuts a short iron sword horizontally from the other side of his shield, the blade flashing across the low foreground, believable sword grip. Half-length close action portrait with face in upper center, grey wet reeds and blurred stakes in pale storm light. No heraldic lion, no plate armor, no cloak. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+03　勇士　二阶　锋芒乍现
+
+中文设计稿
+
+勇士。半出鞘的宽刃、飞扬的靛蓝长穗、剃鬓金辫。侧面停在拔剑的瞬间。剑身刚露出的第一寸白光切过眼睛，剪影像张弓。主色为靛蓝、麦金、冷银。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+A proven sword champion at the exact moment of the draw in a frozen dueling ring. A powerful adult female veteran with one temple shaved, a thick wheat-blonde braided crest sweeping back horizontally, a crooked boxer nose and one notched eyebrow. Tight RIGHT-facing side profile in the upper third, coiled forward like a drawn bow, fearless half-smile. Her heavy indigo sash and a single long blue sword tassel whip to the LEFT. One hand pulls a straight broad blade from an undecorated scabbard held diagonally across her chest by the other. Only a handspan of polished blade has cleared the throat, a sharp white reflection skims her cheek and eye like the first glint of steel. Fitted dark leather lamellar vest with one small dull bronze medal at the collar and unarmored arms. Behind her a white bank of windblown snow and a few ragged indigo tournament pennants. Clean graphic diagonal framing, strong winter daylight, no shield, no helmet, no magic.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+A proven sword champion at the exact moment of the draw in a frozen dueling ring. A powerful adult female veteran with one temple shaved, a thick wheat-blonde braided crest sweeping back horizontally, a crooked boxer nose and one notched eyebrow. Tight RIGHT-facing side profile in the upper third, coiled forward like a drawn bow, fearless half-smile. Her heavy indigo sash and a single long blue sword tassel whip to the LEFT. One hand pulls a straight broad blade from an undecorated scabbard held diagonally across her chest by the other. Only a handspan of polished blade has cleared the throat, a sharp white reflection skims her cheek and eye like the first glint of steel. Fitted dark leather lamellar vest with one small dull bronze medal at the collar and unarmored arms. Behind her a white bank of windblown snow and a few ragged indigo tournament pennants. Clean graphic diagonal framing, strong winter daylight, no shield, no helmet, no magic. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+04　狂战士　三阶　猛击
+
+中文设计稿
+
+狂战士。悬在头顶的黑铁破城锤、张开的狼皮、白色战彩。从对手视角截住砸落前的一拍。双臂围住面孔，重锤截断上边缘，碎炭扑向镜头。主色为焦黑、灰白、炉火橘。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+A berserker mid-swing about to deliver an earth-shaking stunning blow. Dramatic high-angle view from the victim's side of the arc, his whole massive body lunges into the foreground. An older broad, heavyset, pug-faced man with a bristling ginger beard, missing tooth, shaved pate and two rough chalk-white vertical streaks across his face. Teeth bared in fury, his yellow-brown eyes focused on the point of impact. Two raised, scarred, sinewy forearms form an arch framing his wild face. BOTH hands visibly grip one thick wooden haft of a brutal square black iron wrecking maul, the huge battered rectangular head upper left poised to crash down, chipped corners. Split wolf hide across his back flies out like two dark wings. Bare shoulders, filthy hide harness, no plate or helmet or horns. Charcoal fragments and sparks fly across a near-black burnt timber hall, fierce orange forge light catches sweat and soot. Aggressive off-balance diagonal, no blood.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+A berserker mid-swing about to deliver an earth-shaking stunning blow. Dramatic high-angle view from the victim's side of the arc, his whole massive body lunges into the foreground. An older broad, heavyset, pug-faced man with a bristling ginger beard, missing tooth, shaved pate and two rough chalk-white vertical streaks across his face. Teeth bared in fury, his yellow-brown eyes focused on the point of impact. Two raised, scarred, sinewy forearms form an arch framing his wild face. BOTH hands visibly grip one thick wooden haft of a brutal square black iron wrecking maul, the huge battered rectangular head upper left poised to crash down, chipped corners. Split wolf hide across his back flies out like two dark wings. Bare shoulders, filthy hide harness, no plate or helmet or horns. Charcoal fragments and sparks fly across a near-black burnt timber hall, fierce orange forge light catches sweat and soot. Aggressive off-balance diagonal, no blood. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+05　屠龙者　四阶　愤怒回旋
+
+中文设计稿
+
+屠龙者。断翼钩、绷紧的捕鲸索、焦鳞。侧面近景，老猎人向后仰身拉索，钩尖与眼睛相对，刀斧退到身后。主色为铁锈红、炭黑、骨白。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+A veteran dragon slayer works like a whaler hauling down colossal prey. Weather-beaten older woman with a dark burnt cheek, cropped salt-gray hair, eyes narrowed toward the taut cable, strong hooked nose in exact left profile. She leans backwards into a brutal two-handed pull. A gigantic barbed ivory dragon-wing grapnel on a tar-black harpoon shaft curves sharply back like a fishhook beside her face at upper left. Thick rope races diagonally out of frame under visible tension. A butcher's burnt oxhide apron over coarse mail, a few peeled black scales overlapping one shoulder. Behind her, a single vast torn membrane of a dragon wing glows like rust-red stained glass in the furnace light of a volcanic shore. Wind and cinders. Her expressive scarred face and pale curved hook dominate the silhouette. No helmet, no sword, no castle.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+A veteran dragon slayer works like a whaler hauling down colossal prey. Weather-beaten older woman with a dark burnt cheek, cropped salt-gray hair, eyes narrowed toward the taut cable, strong hooked nose in exact left profile. She leans backwards into a brutal two-handed pull. A gigantic barbed ivory dragon-wing grapnel on a tar-black harpoon shaft curves sharply back like a fishhook beside her face at upper left. Thick rope races diagonally out of frame under visible tension. A butcher's burnt oxhide apron over coarse mail, a few peeled black scales overlapping one shoulder. Behind her, a single vast torn membrane of a dragon wing glows like rust-red stained glass in the furnace light of a volcanic shore. Wind and cinders. Her expressive scarred face and pale curved hook dominate the silhouette. No helmet, no sword, no castle. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+06　战神　五阶　斩击
+
+中文设计稿
+
+战神。横贯画面的公牛大号、割裂的朱旗、雷击战刃。迎面视角，红泥涂面的战争领袖正吹号，号口朝观众，身后长矛像麦浪一样倾倒。主色为朱砂、黄铜、烟白。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+God of war, a huge broad dark-skinned veteran with shaved head and a white beard forked into two short braids. Straight head-on eye-level framing at the moment he sounds a mammoth crescent-shaped aurochs war horn. Fierce eyes meet us above the mouthpiece. The enormous black open bell of the horn projects almost straight at the viewer on the right, foreshortened, rimmed in tarnished brass. His bare muscular shoulders are daubed with a single vermilion band of ritual clay, thick knotted crimson war cords across his chest, one jagged colossal iron cleaver strapped behind his left shoulder for his devastating slash. No plate armor. A solid field of torn cinnabar battle standards, a horizon of spears leaning in unison, bone-white dust rolling in a shock wave behind him. Severe silhouette, crushing scale, one unforgiving shaft of white sun.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+God of war, a huge broad dark-skinned veteran with shaved head and a white beard forked into two short braids. Straight head-on eye-level framing at the moment he sounds a mammoth crescent-shaped aurochs war horn. Fierce eyes meet us above the mouthpiece. The enormous black open bell of the horn projects almost straight at the viewer on the right, foreshortened, rimmed in tarnished brass. His bare muscular shoulders are daubed with a single vermilion band of ritual clay, thick knotted crimson war cords across his chest, one jagged colossal iron cleaver strapped behind his left shoulder for his devastating slash. No plate armor. A solid field of torn cinnabar battle standards, a horizon of spears leaning in unison, bone-white dust rolling in a shock wave behind him. Severe silhouette, crushing scale, one unforgiving shaft of white sun. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+07　弑神者　六阶　斩击
+
+中文设计稿
+
+弑神者。斩断神像、藏在裂缝中的凡人、失光金环。用巨大的象牙色神像侧脸压住画面，人物在被斩开的石缝中回首，黑剑穿过金环。主色为象牙白、深墨黑、哑金。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+The Godslayer, a lean exhausted mortal with close-cropped wet black hair, ashen face and a plain black linen executioner's coat. Three-quarter back view, twisting to look over his shoulder at the viewer, his face clear in the upper right third, his shoulders and torso filling the middle down to the lower edge. The only weapon is a brutally plain, straight, black iron greatsword swept diagonally across his shoulder. It has just sliced through a COLOSSAL serene ivory marble idol's face. One closed sculpted eye and the nose fill the entire left half, unmistakably carved stone, the two broken sections drifting apart along the exact line of the sword stroke. A thin hammered gold ring behind the stone head has split into two misaligned arcs. Floating stone splinters hang in the vast black void between the faces. Brilliant raking white light on marble, gold leaf catching at the fracture. Haunting, minimalist, artistically composed. No armor, no crown, no glowing eyes, no blood.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+The Godslayer, a lean exhausted mortal with close-cropped wet black hair, ashen face and a plain black linen executioner's coat. Three-quarter back view, twisting to look over his shoulder at the viewer, his face clear in the upper right third, his shoulders and torso filling the middle down to the lower edge. The only weapon is a brutally plain, straight, black iron greatsword swept diagonally across his shoulder. It has just sliced through a COLOSSAL serene ivory marble idol's face. One closed sculpted eye and the nose fill the entire left half, unmistakably carved stone, the two broken sections drifting apart along the exact line of the sword stroke. A thin hammered gold ring behind the stone head has split into two misaligned arcs. Floating stone splinters hang in the vast black void between the faces. Brilliant raking white light on marble, gold leaf catching at the fracture. Haunting, minimalist, artistically composed. No armor, no crown, no glowing eyes, no blood. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border
+
+──────────────────
+
+另附　重装骑士　四阶　反击
+
+中文设计稿
+
+重装骑士。铆钉巨盾、窥视缝、贴地顶撞。从盾前略俯视，只露半面凹陷的铁盔。盾沿切出一根近乎竖直的亮线。主色为烟黑、孔雀铜绿、冷白。3:4 竖幅，单人叙事立绘。暮钟余烬的世界，北方晚期中世纪的真实材质，暗黑写实油画，薄涂暗部，干笔刮出的高光。大块明暗，有重量的姿态，可信的人体，头部和职业标志物都放在画面上半部。缩小成头像仍能辨认。画满整幅，画内没有文字、边框、界面或水印。
+
+英文出图原词
+
+A heavily armored foot knight battering a gate with her enormous rectangular iron pavise. Eye-level close view from just ABOVE the shield rim. The battered black shield fills the LEFT half of the painting from top to bottom like a vertical wall, a snapped lance lodged in a deep fresh dent, a narrow forged viewing slit, one broad stripe of oxidized verdigris. On the RIGHT a squat dented frog-mouth helmet and one intent human eye in its dark narrow opening. Her head is ducked sharply down, broad fluted steel shoulder drives forward against the shield straps. A low wet stone tunnel recedes into blue-black shadow behind her. Cold daylight catches the silver edge of the shield and the droplets flying sideways at impact. Massive austere geometry. No exposed hair, no sword, no gold, no decorative filigree.
+
+Vertical 3:4, one full-bleed character painting for a serious dark fantasy RPG. Late-medieval Northern European material culture in a ruined world of bronze bells. Painterly cinematic realism, restrained oil glazes and broken dry-brush marks, lifelike anatomy, worn surfaces, deliberate chiaroscuro, matte shadow masses with just a few sharp highlights. Bold, legible silhouette at tiny thumbnail size. The face or helmet and a defining tool must both read in the upper half, keep the head clear of the top edge. Commit to the character-specific camera and action. A moment of lived physical effort. No title, writing, frame, UI, watermark or montage. Avoid glossy CGI, cartoon proportions and generic heroic poses.
+
+Midjourney 参考词
+
+A heavily armored foot knight battering a gate with her enormous rectangular iron pavise. Eye-level close view from just ABOVE the shield rim. The battered black shield fills the LEFT half of the painting from top to bottom like a vertical wall, a snapped lance lodged in a deep fresh dent, a narrow forged viewing slit, one broad stripe of oxidized verdigris. On the RIGHT a squat dented frog-mouth helmet and one intent human eye in its dark narrow opening. Her head is ducked sharply down, broad fluted steel shoulder drives forward against the shield straps. A low wet stone tunnel recedes into blue-black shadow behind her. Cold daylight catches the silver edge of the shield and the droplets flying sideways at impact. Massive austere geometry. No exposed hair, no sword, no gold, no decorative filigree. Dark fantasy, grim medieval oil painting, dramatic chiaroscuro, weathered surfaces, lifelike anatomy --ar 3:4 --no text, logo, watermark, border

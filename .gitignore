@@ -1,0 +1,49 @@
+# 本地安装包、解压后的客户端与备份
+*.zip
+*.7z
+*.rar
+*.apk
+*.exe
+/地下城堡客户端/
+/暮钟余烬客户端/
+/上版备份/
+
+# 构建输出与工具缓存
+/.tools/
+/Client/app/game/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vs/
+
+# 本机配置、密钥与个人进度
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.sav
+*.save
+/Client/app/saves/
+
+# 工具工作区、旧版试画和程序调试数据
+/Client/art-trials/
+/Client/gpu.json
+/Client/canvas.json
+/Client/portraits/units/60[123]-*.png
+/Client/first-*.png
+/Client/journey-*.png
+/Client/folio-*.png
+/Client/realm-*.png
+/Client/gait-*.png
+/Frost/pose-*.png
+/Frost/*.mp4
+/Frost/寒霜幼龙.html
+/Visual/地下城堡.html

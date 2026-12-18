@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>暮钟余烬 · 弑神者之路</title>
+<style>
+:root{color-scheme:dark;--ivory:#f5e4c5;--gold:#d6b17a;--brass:#947043;--line:#71573994;--paper:#131311}
+*{box-sizing:border-box}
+html{background:#0d0f0f;color:var(--ivory);font-family:"Songti SC",SimSun,serif}
+body{min-height:100vh;margin:0;background:radial-gradient(ellipse at 20% -18%,#4d3a2499,transparent 58%),radial-gradient(ellipse at 100% 90%,#19272b,transparent 65%),#0c0d0e}
+main{max-width:2180px;margin:auto;padding:clamp(20px,2.3vw,66px) 3.8vw 26px}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;transition:color .17s,border-color .17s,background .17s}
+button{background:none;border:0;padding:0}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header,.sub,.cmd,footer,.smallrow{display:flex;align-items:center;gap:16px}
+header{align-items:end;justify-content:space-between;padding-bottom:1.4vw;border-bottom:1px solid var(--line);position:relative}
+header:after{content:"";position:absolute;left:0;bottom:-3px;width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+.crest,.label,.tag{font:500 clamp(13px,1vw,17px)/1.5 SimSun,serif;color:var(--gold);letter-spacing:.15em}
+.crest{display:flex;align-items:center;gap:11px}.crest svg{width:31px;height:31px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,3.25vw,66px);line-height:1.15;letter-spacing:.14em;font-weight:500;margin:.22em 0 .09em}
+.cmd button,.cmd a,.outline{padding:.68em 1.05em;border:1px solid #90755085;background:#100f0d66;font-size:clamp(14px,1vw,19px);letter-spacing:.08em;white-space:nowrap}
+.cmd button:hover,.cmd a:hover,.outline:hover,.cmd [aria-pressed=true],.copy:hover{border-color:#d7b275;background:#573c226e;color:#ffedc2}
+.cmd{gap:10px;padding-bottom:.38vw;flex-wrap:wrap}
+.sub{margin:1.42vw 0 1vw}.sub b{font-size:clamp(18px,1.48vw,30px);font-weight:500;letter-spacing:.13em}
+.sub i{height:1px;background:linear-gradient(90deg,#85613987,transparent);flex:1}
+.sub em,footer,.note{font:400 clamp(13px,.94vw,17px)/1.6 "Microsoft YaHei",sans-serif;color:#b3aa9a;letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(7px,.87vw,24px)}
+.tile{display:block;min-width:0;position:relative}
+.pic{position:relative;display:block;background:#171917;isolation:isolate}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.pic:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ba976e88,inset 0 -28px 35px -26px #070605;pointer-events:none}
+.tile:hover .pic:after{box-shadow:inset 0 0 0 2px #e2be86,0 0 24px #f8c5832b}
+.name{display:block;font-size:clamp(18px,1.55vw,32px);line-height:1.5;letter-spacing:.09em;margin-top:.14em}
+.meta{font:400 clamp(12px,.92vw,18px)/1.55 SimSun,serif;color:#d0b185;display:block;letter-spacing:.06em}
+.step{position:relative;height:1px;display:block;width:calc(100% + .87vw);background:linear-gradient(90deg,#b28750,#695335,#b28750);margin:1.3vw 0 .78vw 0}
+.step:before{content:'';position:absolute;left:calc(50% - .435vw);top:0;transform:translate(-50%,-50%) rotate(45deg);width:7px;height:7px;background:#c89e67;box-shadow:0 0 0 3px #151515,0 0 0 4px #8a693d}
+.tile:first-child .step{background:linear-gradient(90deg,transparent,#b28750)}
+.tile:last-child .step{width:100%;background:linear-gradient(90deg,#b28750,transparent)}
+.tile:last-child .step:before{left:50%;background:#ffdfa0;box-shadow:0 0 0 3px #151515,0 0 0 4px #dfa860,0 0 12px 4px #d79744}
+.old .pic img{aspect-ratio:380/508}
+#old{margin:1.8vw 0 1vw;border-top:1px solid var(--line)}
+footer{margin-top:1.85vw;border-top:1px solid var(--line);padding-top:16px;justify-content:space-between}
+footer a{color:#dcb787}
+.blind :is(.name,.meta,.hed,.branch,.step){visibility:hidden}
+.blind #old,.only #old,.blind footer{display:none}
+#mini{display:none}.only #mini{display:block}.blind #mini{display:none}
+.smallrow{justify-content:center;gap:3vw}.smallrow img{border:1px solid #886b46;width:42px;height:54px;object-fit:cover;object-position:50% 10%}
+dialog{color:var(--ivory);background:radial-gradient(ellipse at right,#282422,#0d0e0f);padding:0;border:1px solid #8f6c40;width:min(1280px,95vw);max-height:96vh;box-shadow:0 18px 90px #000b}
+dialog::backdrop{background:#060606e8;backdrop-filter:blur(7px)}
+.detail{display:grid;grid-template-columns:1.08fr 1fr;align-items:center}
+#art{display:block;width:100%;max-height:89vh;object-fit:contain;cursor:zoom-in;background:#090909}
+article{padding:clamp(16px,2.55vw,48px);min-width:0}
+.close{position:absolute;right:15px;top:12px;font-size:30px;width:38px;height:38px;background:#151513cc;color:#f7deb9;border:1px solid var(--line)}
+h2{font-weight:500;letter-spacing:.09em;font-size:clamp(32px,3.25vw,63px);margin:.23em 0 .5em}
+h3{font-size:clamp(18px,1.46vw,25px);letter-spacing:.05em;margin-bottom:.52em;color:#dfb574;font-weight:500}
+.note{font-size:clamp(14px,1.12vw,19px);color:#ded3c3}.tag{display:block;margin:12px 0 18px}
+.chooser{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0;border-top:1px solid var(--line);padding-top:14px}
+.chooser button{font-size:16px;line-height:1.6;color:#c5bbaa;border-bottom:1px solid transparent}
+.chooser [aria-pressed=true]{color:#f6cf8f;border-color:#f6cf8f}
+textarea{font:14px/1.65 "Microsoft YaHei",sans-serif;resize:vertical;display:block;width:100%;height:clamp(90px,16vh,180px);color:#ded5c5;padding:11px;border:1px solid var(--line);background:#0909088c}
+.bottom{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:15px 0;justify-content:space-between}.copy{background:#654222;border:1px solid #997240;padding:.68em 1em} .bottom a{color:var(--gold)}
+.pager{border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+@media(max-width:1000px){header{align-items:start;flex-direction:column}.grid{grid-template-columns:repeat(4,1fr)}.sub{margin:16px 0}.step{margin:18px 0 12px}.sub em{font-size:12px}.cmd{gap:7px}.cmd button,.cmd a{padding:.53em .65em}}
+@media(max-width:740px){.detail{grid-template-columns:1fr}#art{max-height:57vh}.grid{grid-template-columns:repeat(2,1fr)}.sub i{display:none}.sub{justify-content:space-between}.sub em{max-width:55%}footer{align-items:start;flex-direction:column}.smallrow{flex-wrap:wrap}}
+</style>
+<main>
+<header><div><div class="crest"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 1v38M2 20h6l12-14 12 14h6M7 30q5-3 5-11a8 8 0 0 1 16 0q0 8 5 11ZM16 33l4 4 4-4M5 17l15-15 15 15M13 26h14"/></svg>暮钟余烬　/　职业立绘　·　卷一</div><h1 class="hed">弑神者之路</h1></div>
+<div class="cmd"><button id="blind" aria-pressed="false">隐去名字</button><button id="miniBtn" aria-pressed="false">查看小头像</button><button class="branch" id="knight">分支对照　重装骑士 ↗</button></div></header>
+<div class="sub"><b>本次试绘</b><i></i><em>点击画像看原图和提示词　·　← → 翻页</em></div><section class="grid" id="new"></section>
+<div id="old"><div class="sub"><b>游戏原图</b><i></i><em>同列为同一职业</em></div><section class="grid old" id="olds"></section></div>
+<div id="mini"><div class="sub"><b>头像尺寸</b><i></i><em>42 × 54　模拟队员栏</em></div><div class="smallrow" id="small"></div></div>
+<footer><span>冒险者和战士同属一阶。战神还可以转职为大游侠，本卷沿弑神者分支展示。</span><a href="六阶职业提示词.html" target="_blank">六阶职业提示词 ↗</a><a href="本组提示词.txt" target="_blank">本组出图原词 ↗</a></footer>
+</main>
+<dialog id="zoom"><button class="close" aria-label="关闭">×</button><div class="detail"><a id="original" target="_blank"><img id="art"></a><article>
+<div class="label" id="rank"></div><h2 id="title"></h2><h3 id="sign"></h3><p id="desc" class="note"></p><span class="tag" id="palette"></span>
+<div class="chooser"><button data-k="zh">中文</button><button data-k="prompt">出图原词</button><button data-k="mj">Midjourney</button></div>
+<textarea readonly aria-label="当前绘图提示词"></textarea>
+<div class="bottom"><button class="copy">复制提示词</button><a id="filelink" target="_blank">原尺寸 ↗</a><button class="outline" id="swap"></button></div>
+<div class="pager"><button class="outline" id="left">← 上一张</button><span id="num"></span><button class="outline" id="right">下一张 →</button></div>
+</article></div></dialog>
+<script>
+const list=__DATA__,q=s=>document.querySelector(s),path=(i,old)=>(old?'原图对照':'试绘')+'/'+list[i].id+'-'+list[i].name+'.png';
+let idx=0,old=false,lang='zh';
+const dialog=q('#zoom');
+function fill(){
+ const r=list[idx];q('#title').textContent=r.name;q('#rank').textContent=(old?'原图对照':'本次试绘')+'　/　'+r.rank+'　·　'+r.skill;
+ q('#art').src=q('#filelink').href=q('#original').href=path(idx,old);q('#art').alt=r.name;
+ q('#sign').textContent=r.sign;q('#desc').textContent=r.pose;q('#palette').textContent=r.palette;
+ q('textarea').value=r[lang];q('#num').textContent=idx===7?'分支对照':(idx+1)+' / 7';
+ q('#swap').textContent=old?'看试绘':'看原图';q('.copy').textContent='复制提示词';
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===lang));
+}
+function show(i,isOld){idx=i;old=isOld;fill();dialog.showModal();dialog.scrollTop=0}
+list.slice(0,7).forEach((r,i)=>{
+ for(const id of ['new','olds','small']){
+ const btn=document.createElement('button');btn.className='tile';const img='<img src="'+path(i,id==='olds')+'" alt="'+r.name+'">';
+ btn.innerHTML=id==='small'?img:'<span class="pic">'+img+'</span>'+(id==='new'?'<span class="step"></span><span class="name">'+r.name+'</span><span class="meta">'+r.rank+'　·　'+r.skill+'</span>':'');
+ btn.onclick=()=>show(i,id==='olds');q('#'+id).append(btn)
+ }
+});
+q('#knight').onclick=()=>show(7,false);
+q('#swap').onclick=()=>{old=!old;fill()};q('.close').onclick=()=>dialog.close();
+q('#blind').onclick=e=>{const active=document.body.classList.toggle('blind');e.currentTarget.setAttribute('aria-pressed',active);e.currentTarget.textContent=active?'显示名字':'隐去名字'};
+q('#miniBtn').onclick=e=>{document.body.classList.remove('blind');q('#blind').textContent='隐去名字';q('#blind').setAttribute('aria-pressed',false);const active=document.body.classList.toggle('only');e.currentTarget.setAttribute('aria-pressed',active);e.currentTarget.textContent=active?'显示原图':'查看小头像'};
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{lang=b.dataset.k;fill()});
+function turn(d){idx=idx===7?(d===1?0:6):(idx+d+7)%7;fill();dialog.scrollTop=0}
+q('#left').onclick=()=>turn(-1);q('#right').onclick=()=>turn(1);
+dialog.addEventListener('keydown',e=>{if(e.target.tagName==='TEXTAREA')return;if(e.key==='ArrowLeft')turn(-1);if(e.key==='ArrowRight')turn(1)});
+q('.copy').onclick=async()=>{let done=false;try{await navigator.clipboard.writeText(q('textarea').value);done=true}catch{q('textarea').select();done=document.execCommand('copy')}q('.copy').textContent=done?'已复制':'请按 Ctrl + C'};
+</script></html>
+

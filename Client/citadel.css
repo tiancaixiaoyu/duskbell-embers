@@ -1,0 +1,98 @@
+/* The winter gate and the frontier share one HUD. */
+#keepView{position:absolute;inset:0;pointer-events:none;display:none;overflow:hidden;background:#090a0a}
+#keepView img{position:absolute;left:0;top:0;width:1774px;height:887px;transform-origin:0 0;will-change:transform}
+body:is([data-scene=home],[data-scene=prologue],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #keepView{display:block}
+body:is([data-scene=home],[data-scene=prologue],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #world{visibility:hidden}
+body:is([data-scene=home],[data-scene=prologue],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #game{background:radial-gradient(ellipse at 46% 47%,transparent 50%,#0607074a 86%,#030303bd)}
+body:is([data-scene=home],[data-scene=prologue],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #game:before{box-shadow:inset 0 0 77px #09080588}
+.relic{width:1.8em;height:1.8em;flex:none;display:inline-block;vertical-align:middle;background:url('relic-icons.png') var(--sx) var(--sy)/400% 400% no-repeat;filter:drop-shadow(1px 2px 2px #0009)}
+body:is([data-scene=home],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #game{
+ --edge:clamp(46px,7.8vh,84px);--gold:#d9bc82;--warm:#f2e2c4;
+ --faded:#ada28f;--rule:linear-gradient(90deg,transparent,#ab895287 22%,#c5a36ba8 50%,#ab895287 78%,transparent);
+ --metal:var(--grain),linear-gradient(100deg,#090a0bea,#121211f5 28%,#0b0b0cf5 72%,#141310ed);
+ color:var(--warm);text-shadow:0 1px 4px #000;
+}
+body:is([data-scene=home],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #game {
+ & header,& nav{height:var(--edge);padding:0 2vw;border:0;background:var(--metal);box-shadow:0 5px 19px #08080799}
+ & header:after,& nav:before{height:1px;background:linear-gradient(90deg,#655337,#d7b87d 15%,#725e3f 37%,#b59664,#725e3f 63%,#d7b87d 85%,#655337);width:100%;opacity:.88;bottom:0}
+ & header .place{color:#ebd6ad;gap:.56em;font-size:clamp(19px,1.43vw,28px);letter-spacing:.17em;white-space:nowrap}
+ & .place .relic{width:1.94em;height:1.94em;filter:sepia(.16) brightness(1.19) drop-shadow(1px 2px 2px #0009)}
+ & header .resources{gap:clamp(10px,2.2vw,50px);min-width:0}
+ & header .res{gap:8px;min-width:0}
+ & .res .relic{width:clamp(21px,1.84vw,40px);height:clamp(21px,1.84vw,40px)}
+ & .res small{font:clamp(14px,1.04vw,22px) var(--serif);color:#d2c7b2;flex:none}
+ & .res strong{font:normal clamp(17px,1.23vw,23px) Georgia;color:#f8eacf;min-width:.63em}
+ & .res:first-child strong{color:#fbd58b}
+ & .storeButton{font:600 clamp(16px,1.11vw,20px) var(--serif);color:#e0ccaa;gap:.68em;letter-spacing:.13em}
+ & .settings .relic{width:1.55em;height:1.55em;opacity:.8}
+ & header button:hover .relic,& nav button:hover .relic{filter:brightness(1.32) drop-shadow(0 0 6px #c8995555)}
+ & nav{box-shadow:0 -7px 26px #0009;background:var(--grain),linear-gradient(#151512ea,#070807fa)}
+ & nav:before{top:0}
+ & nav button{width:17%;max-width:330px;font-size:clamp(16px,1.27vw,24px);color:#dfcfb0;gap:.68em}
+ & nav button.active{color:#f8e2b6;background:radial-gradient(ellipse at 50% 0,#9e714f57,transparent 74%),linear-gradient(90deg,transparent,#80572d25,transparent)}
+ & nav button.active:after{top:-5px;box-shadow:0 0 14px #c18b50;background:#dfb976;border:1px solid #ffe1ab;width:8px;height:8px}
+ & nav button:hover:not(.locked){color:#ffebc4;background-color:#ab81451a}
+ & nav .locked{color:#b6ac9a}
+ & nav .locked .relic,& .menu .locked .relic{opacity:.73;filter:grayscale(.55) drop-shadow(0 2px 2px black)}
+ & .locked .ico-lock{width:13px;height:13px;stroke:#b6aa94;opacity:.68}
+ & .journal{bottom:calc(var(--edge) + 1.9vh);left:1.7vw;padding:9px 46px 9px 14px;border-left:1px solid #b79562;font-size:clamp(14px,1vw,19px);color:#ebdec8;background:linear-gradient(90deg,#090807eb,#100f0cbd 70%,transparent);max-width:32%}
+ & .side{
+   right:2.35vw;top:49%;width:clamp(252px,21.5vw,425px);
+   max-height:calc(100% - 2 * var(--edge) - 20px);padding:clamp(16px,2.35vh,36px) clamp(14px,1.44vw,28px);
+   gap:clamp(8px,1.45vh,22px);overflow:visible;
+   border:1px solid #927346;
+   box-shadow:0 12px 40px #000a,0 0 0 2px #0a0908aa,inset 0 0 0 4px #0b0a08c9,inset 0 0 0 5px #82684280,inset 0 0 43px #050504;
+   background:var(--grain),radial-gradient(ellipse at top,#65533748,transparent 40%),linear-gradient(134deg,#151411f7,#0a0b0bf2 36%,#0e0e0de8 70%,#11100dfb)
+ }
+ & .side:before,& .side:after{
+   content:'';position:absolute;top:-2px;left:-2px;right:-2px;height:30px;pointer-events:none;
+   background:
+   linear-gradient(135deg,#d0ae73 0 5px,transparent 5px 8px,#b39769 8px 9px,transparent 9px) left top/28px 28px no-repeat,
+   linear-gradient(-135deg,#d0ae73 0 5px,transparent 5px 8px,#b39769 8px 9px,transparent 9px) right top/28px 28px no-repeat,
+   var(--rule) center 1px/100% 1px no-repeat
+ }
+ & .side:after{top:auto;bottom:-2px;transform:scaleY(-1)}
+ & .paneTop{color:#e6d2ac;letter-spacing:.2em;line-height:1.65;font-size:clamp(19px,1.54vw,29px);margin:0 0 .2em}
+ & .paneTop i{width:6px;height:6px;box-shadow:0 0 0 2px #1b1916,0 0 0 3px #a2875a;background:#d1b37b}
+ & .paneTop:before,& .paneTop:after{background:linear-gradient(90deg,transparent,#b29461)}
+ & .side .btn.primary{
+  min-height:clamp(45px,6.62vh,75px);font:600 clamp(20px,1.46vw,30px) var(--serif);letter-spacing:.2em;
+  overflow:hidden;flex:none;border:1px solid #c49d64;color:#ffe9c4;text-shadow:0 2px 3px black;
+  background:var(--grain),radial-gradient(ellipse at 50% 30%,#8b3625,#502018 54%,#29120c 94%);
+  box-shadow:inset 0 0 0 2px #180b07,inset 0 0 0 3px #a55f3b,inset 0 0 18px #120300,0 4px 10px #0008
+ }
+ & .side .btn.primary:before,& .side .btn.primary:after{width:7px;height:7px;background:#cdac73;box-shadow:inset 0 0 0 2px #3f1609}
+ & .side .btn.primary span{gap:.65em}
+ & .side .btn.primary .cool{inset:-16px -24px;background:#13090593;border-right:2px solid #eac1808c}
+ & .menu{gap:0}
+ & .menu button{
+   height:clamp(42px,6.75vh,84px);border:0;font:600 clamp(17px,1.29vw,24px) var(--serif);letter-spacing:.14em;padding:0 .55em;gap:.76em;
+   color:#f2e0c0;text-shadow:0 2px 4px #000
+ }
+ & .menu button:not(:last-child):after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--rule);opacity:.5}
+ & .menu button:hover{background:linear-gradient(90deg,transparent,#aa874420 25%,#aa874415 80%,transparent)}
+ & .menu button.locked{color:#c2baa9}
+ & .menu button small{font:clamp(12px,.85vw,17px) "Microsoft YaHei";color:#b9af9f;letter-spacing:0}
+ & .menu b{font:26px Georgia;color:#d6b478}
+ & #anchors button{pointer-events:auto;position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center}
+ & #anchors span{position:relative;white-space:nowrap;background:linear-gradient(90deg,transparent,#0c0805db 18%,#0c0805ed 50%,#0c0805db 82%,transparent);text-shadow:0 2px 3px #000,0 0 5px #000;color:#f9dfae;letter-spacing:.17em;font:600 clamp(15px,1.16vw,22px)/2 var(--serif);padding:0 1.78em}
+ & #anchors span:before,& #anchors span:after{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--rule)}
+ & #anchors span:after{top:auto;bottom:0}
+ & #anchors .ritual span{position:absolute;top:106%;left:50%;transform:translateX(-50%);color:#ffdf9e}
+ & #anchors button:is(:hover,:focus-visible) span{color:#fff2cb;text-shadow:0 0 9px #f99c30,0 2px 4px #000;background:linear-gradient(90deg,transparent,#401f0bef 18%,#321403ef 82%,transparent)}
+}
+@media(max-height:635px),(max-width:1080px){
+ body:is([data-scene=home],[data-scene=city],[data-scene=pub],[data-scene=manor],[data-scene=forge]) #game{
+   & .side{padding:12px;gap:6px;right:1.5vw}
+   & .menu button{height:clamp(36px,6.3vh,49px);gap:9px}
+   & .paneTop{font-size:18px;margin:0}
+   & .side .btn.primary{min-height:41px}
+   & .menu .relic,& .side .btn.primary .relic{width:27px;height:27px}
+   & .journal{font-size:13px;max-width:32%;padding:7px 24px 7px 9px}
+   & .journal span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+   & nav button{width:20%;letter-spacing:1px;gap:.45em}
+   & header .resources{gap:1.5vw}
+   & .res small{display:none}
+   & .place .relic{width:1.5em;height:1.5em}
+ }
+}

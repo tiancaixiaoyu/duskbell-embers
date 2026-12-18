@@ -1,0 +1,71 @@
+/* The same coordinate space drives rank labels, career buttons and paths. */
+#overlay .box:has(.careerAtlas){
+ position:relative;isolation:isolate;padding:clamp(10px,2vh,25px) clamp(12px,1.8vw,38px) clamp(7px,1.8vh,21px);
+ width:min(96vw,1850px);height:min(94vh,1100px);max-height:96vh;
+ background:linear-gradient(180deg,#090b0efa 0%,#0c1013cf 10%,#0b101655 26%,#0506084d 61%,#05060595 100%),url('career-ash.png') 50% 48%/cover no-repeat,#0e1114;
+ border-color:#b19766;box-shadow:inset 0 0 0 3px #0b0b0a,inset 0 0 0 4px #98805869,inset 0 0 70px #030609d0,0 14px 62px #000c
+}
+#overlay .box:has(.careerAtlas) h2{margin:0 0 .35em;letter-spacing:.24em;font-size:clamp(19px,1.65vw,32px);font-weight:600}
+#overlay .box:has(.careerAtlas,.artGallery) h2 small{font:400 .61em/1.5 var(--serif);letter-spacing:.08em;color:#d4b686;margin-left:.65em}
+#overlay .box:has(.careerAtlas)>.foot{position:absolute;z-index:4;right:1.8vw;top:clamp(10px,1.7vh,23px);margin:0}
+#overlay .box:has(.careerAtlas)>.foot .btn{min-height:0;min-width:0;height:clamp(28px,4.2vh,44px);padding:0 1.15em;font-size:clamp(13px,1.04vw,19px);letter-spacing:.1em;color:#f0d7ac;background:var(--grain),#211d18c9;border-color:#91724e;box-shadow:inset 0 0 0 2px #140f0d}
+#overlay .box:has(.careerAtlas)>.body{padding:0;white-space:normal;flex:1;min-height:0}
+.careerAtlas{display:flex;flex-direction:column;height:100%;min-width:770px;min-height:343px}
+.bookViews{display:flex;justify-content:center;align-items:stretch;flex:none;font:500 clamp(15px,1.27vw,23px)/1.3 var(--serif);letter-spacing:.13em}
+.bookViews button{color:#d1c2a9;letter-spacing:inherit;min-width:7.4em;padding:.6em 1.12em .7em;position:relative;text-shadow:0 1px 4px black}
+.bookViews button+button:before{content:'';position:absolute;left:0;top:34%;height:40%;border-left:1px solid #9c773863}
+.bookViews button:is([aria-pressed=true],:hover,:focus-visible){box-shadow:inset 0 2px #ddad5a;background:linear-gradient(#bd7b2d33,transparent);color:#ffdda1}
+.bookViews [aria-pressed=true]:after{content:"";position:absolute;left:calc(50% - 3px);top:1px;transform:rotate(45deg);background:#efc888;width:6px;height:6px}
+.treePanel{position:relative;display:flex;min-height:0;flex:1;margin:0 1.1% .3% 0}
+.rankKey{display:grid;grid-template-rows:repeat(var(--levels),1fr);width:clamp(40px,3.95vw,70px);font:500 clamp(13px,1.1vw,21px)/1 var(--serif);letter-spacing:.12em;color:#cfb488;text-shadow:0 1px 4px #000,0 1px 5px #000}
+.rankKey span{display:grid;place-items:center;position:relative}
+.rankKey span+span:before{content:'';height:55%;position:absolute;bottom:73%;width:1px;background:linear-gradient(transparent,#9d7a44aa,transparent)}
+.treeCanvas{position:relative;flex:1;container-type:size;isolation:isolate}
+.treeCanvas svg{position:absolute;width:100%;height:100%;inset:0;pointer-events:none;filter:drop-shadow(0 1px 1px #000)}
+.treeCanvas path{stroke:#c6ac7f;stroke-width:1.25;fill:none;vector-effect:non-scaling-stroke}
+.treeCanvas path.lit{stroke:#ffd480;stroke-width:2;filter:drop-shadow(0 0 4px #f7a12f)}
+#overlay .careerNode{--edge:#9a8058;--panel:linear-gradient(115deg,#2a2824,#141414);width:min(calc(94cqw / var(--lanes)),155px);height:min(calc(46cqh / var(--levels)),50px);position:absolute;transform:translate(-50%,-50%);display:grid;place-items:stretch;padding:0;filter:drop-shadow(0 2px 5px #000);font:500 clamp(11px,1.27cqw,21px)/1.2 var(--serif);color:#dfd9cb}
+#overlay .careerNode.central{width:min(18cqw,252px);font-size:clamp(13px,1.56cqw,24px);letter-spacing:.16em}
+#overlay .careerNode span,#overlay .careerNode span:before{clip-path:polygon(6% 0,94% 0,100% 50%,94% 100%,6% 100%,0 50%)}
+#overlay .careerNode span{display:grid;place-items:center;background:var(--edge);isolation:isolate;position:relative;width:100%;height:100%;white-space:nowrap;text-shadow:0 1px 2px black}
+#overlay .careerNode span:before{content:'';position:absolute;inset:1px;background:var(--grain),var(--panel);z-index:-1}
+#overlay .careerNode:is(.root,.terminal){--panel:linear-gradient(#352719,#151310 60%,#2c2116);--edge:#e1b268;color:#f1d8aa}
+.careerNode:is(.root,.terminal):after{content:'';position:absolute;width:.42em;height:.42em;top:0;left:50%;transform:translate(-50%,-50%) rotate(45deg);border:1px solid #68451c;box-shadow:0 0 0 2px #17110c;background:#f1d299}
+.careerNode.root:not(.terminal):after{top:100%}
+#overlay .careerNode[data-known=true]{--panel:linear-gradient(#6a3023,#321512);--edge:#e2a44b;color:#ffd899}
+#overlay .careerNode:is(.lit,:hover,:focus-visible){--panel:linear-gradient(#794521,#382110);--edge:#ffe1a3;color:#fff3cd;filter:drop-shadow(0 0 6px #f8a12a90)}
+@media(max-height:570px){.bookViews button{padding-block:.4em}#overlay .careerNode{height:calc(52cqh / var(--levels))}}
+.reagents{display:flex;flex-wrap:wrap;gap:.35em}
+.reagent{display:flex;align-items:center;gap:.39em;padding:.2em .56em .2em .2em;font-size:.92em;color:#ead6b0;border:1px solid #93714170;background:#110f0ca1}
+.reagent:hover{border-color:#c6a46c;color:#ffebb6}
+.reagent .wareArt{position:static;display:inline-block;width:2.1em;height:2.1em;margin:0}
+.reagentSources{white-space:normal;line-height:1.6;font-size:.95em}
+.reagentSources p{margin:.5em 0}
+.reagentSources b{color:#e2be84}
+
+/* Illustrated book, inspection and keyboard paging. */
+#overlay .box:has(.folioIndex){width:min(95vw,1570px);height:91vh;max-height:94vh}
+#overlay .folioFilters{grid-template-columns:repeat(7,1fr);z-index:3}
+.folioBand{display:block;padding:.3em 0 .95em}
+.folioBand h3{text-align:left;padding-left:.25em;font-weight:500}
+.folioBand h3 button:hover,.originBand button:hover{color:#ffd291}
+.originBand button{display:flex;align-items:center;gap:.8em;margin:.65em 0;font-size:.94em}
+.originBand .miniature{height:2.8em;width:2.15em}
+.folioGrid{grid-template-columns:repeat(10,minmax(0,1fr));padding-left:0;gap:.6em;border:none}
+.folioCard{border:1px solid #816642;background:#101112;text-align:center;padding:2px;display:grid;align-items:start;color:#dbc8a7;letter-spacing:0}
+.folioCard img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.folioCard span{padding:.28em 0;font-size:clamp(12px,1.1vw,18px);margin-top:.16em}
+.folioCard small{margin-bottom:.23em;color:#b89969;font:400 .78em/1.45 var(--serif)}
+.folioCard[data-known=true]{border-color:#e2b779}
+.folioCard:hover{background:#36281a;border-color:#c9a15e}
+.artZoom{position:relative;display:grid;justify-items:center;width:100%;padding:0;cursor:zoom-in}
+.artZoom span{position:absolute;bottom:0;letter-spacing:.2em;font-size:.85em;padding:.3em 1em;color:#ffe6ac;background:#0a0a0beb;border:1px solid #8e7047}
+#overlay .box:has(.artGallery){width:min(92vw,96vh);max-height:97vh;padding:1.6vh 2vw}
+#overlay .box:has(.artGallery) h2{font-size:clamp(17px,2.6vh,32px);margin:0 0 1vh}
+#overlay .box:has(.artGallery) .foot{margin-top:1vh}
+#overlay .box:has(.artGallery) .body{white-space:normal;padding:.7vh 0}
+.artGallery{display:flex;align-items:center;justify-content:space-between;gap:1vw}
+.galleryPlate{display:block;max-width:79%;height:70vh;object-fit:contain;margin:auto}
+.turnPage{padding:0;color:#c8a66d;font:400 6vh Georgia;flex:1;height:42vh}
+.turnPage:hover{color:#ffdfa6;background:#c1873a10}
+@media(max-width:1080px){.folioGrid{grid-template-columns:repeat(5,minmax(0,1fr))}.folioFilters button{letter-spacing:0}}
